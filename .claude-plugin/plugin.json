@@ -1,0 +1,8 @@
+{
+  "name": "metodologias",
+  "version": "0.1.0",
+  "description": "Metodologías de desarrollo apalancado por IA (DDD, SDD, BDD, TDD, Documentation-Driven, harness engineering): diagnóstico y plan, artefactos y evaluación de cambios según el momento del proyecto.",
+  "author": {
+    "name": "esedesofiaaa"
+  }
+}
